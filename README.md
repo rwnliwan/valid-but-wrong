@@ -1,6 +1,6 @@
 # ValidButWrong — Gemara onboarding evidence
 
-**What this is.** A friction log from one newcomer journey through Gemara's
+**What this is.** A friction log produced with agent assistance on the first pass, from one newcomer journey through Gemara's
 official onboarding: the tutorial *Write and validate your first control
 catalog*, the FAQ, and the Control Catalog Guide, starting from
 https://gemara.openssf.org/. The top finding (F-01) is worked into a

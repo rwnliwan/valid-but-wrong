@@ -32,7 +32,9 @@ Severity: **blocking** = journey stops or trust in the result breaks ·
 - **Command / output:**
   ```console
   $ grep -A2 'CTL02.AR01' work/test-semantic-contradiction.yaml
+          - id: EXAMPLE.WEB.CTL02.AR01
           text: The service MAY serve all traffic over plain HTTP.
+            applicability: ["production"]
   $ cue vet -c -d '#ControlCatalog' github.com/gemaraproj/gemara@v1.6.0 work/test-semantic-contradiction.yaml
   $ echo $?
   0

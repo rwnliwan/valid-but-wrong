@@ -32,4 +32,4 @@ echo $?
 It was an agent pre-run: each friction entry is written so the applicant
 can reproduce it personally before citing it, and entries he cannot
 reproduce should be dropped. No professional GRC experience is claimed.
-Nothing here was published, posted as an issue or PR, or sent to mentors.
+Published as applicant evidence on 16 December 2026; not posted as an issue or PR, and not sent to mentors.
